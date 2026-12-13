@@ -13,9 +13,5 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    container:
-      image: mcr.microsoft.com/playwright:v1.65.2-noble
-      options: --user 1001
-
     steps:
-      - uses: brdgm/github-action-test-e2e@v1
+      - uses: brdgm/github-action-test-e2e@v2
