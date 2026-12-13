@@ -2,7 +2,7 @@ import pluginVue from 'eslint-plugin-vue'
 import { defineConfigWithVueTs, vueTsConfigs } from '@vue/eslint-config-typescript'
 import pluginVitest from '@vitest/eslint-plugin'
 import pluginPlaywright from 'eslint-plugin-playwright'
-import i18nJsonPlugin from 'eslint-plugin-i18n-json'
+import i18nJsonPlugin from '@brdgm/eslint-plugin-i18n-json'
 import path from 'node:path'
 
 export default defineConfigWithVueTs(
