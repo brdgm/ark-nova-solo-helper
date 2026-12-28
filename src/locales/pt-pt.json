@@ -1,0 +1,223 @@
+{
+  "gameTitle": "Ark Nova",
+  "home": {
+    "title": "Ark Nova Solo Helper",
+    "play1": "Joga o <a href='https://boardgamegeek.com/thread/2823056/rno-alternative-solo-mode' target='_blank' rel='noopener'><b>Modo Solo A.R.N.O. 3.0</b></a> (não oficial) do <a href='https://boardgamegeek.com/boardgame/342942/ark-nova' target='_blank' rel='noopener'><b>Ark Nova</b></a>. Ao contrário do modo solo oficial, este simula um ou mais adversários adicionais, como num jogo com vários jogadores.",
+    "play2": "Para jogar o modo solo só precisas do jogo base. Esta aplicação de apoio substitui o baralho de cartas do ARNO e os dados, e acompanha a progressão do ARNO.",
+    "feedback": "Discussão e comentários:"
+  },
+  "setup": {
+    "title": "Preparar o jogo",
+    "players": {
+      "title": "Jogador",
+      "playerCount": "Jogadores humanos",
+      "playerCountItem": "{count} jogador | {count} jogadores",
+      "playerColor": "Cor do jogador | Cor do jogador {index}",
+      "botCount": "Bots ARNO",
+      "botCountItem": "{count} bot ARNO | {count} bots ARNO",
+      "botColor": "Cor do ARNO | Cor do ARNO {index}"
+    },
+    "difficultyLevel": {
+      "title": "Nível de dificuldade",
+      "easy": "Fácil",
+      "hard": "Difícil",
+      "level7plus": "Nível 7+: se quiseres jogar com mais dificuldade, dá ao ARNO um ponto de conservação no início do jogo por cada nível adicional."
+    },
+    "expansions": {
+      "title": "Expansões",
+      "arno-conservation-project-module": "ARNO: determinação variável da condição dos projetos de conservação",
+      "marine-worlds": "Marine Worlds",
+      "marineWorldsNewActionCards": "Tira 3 das <b>novas cartas de ação</b> ao acaso e escolhe 2 delas (com tipos de ação diferentes)."
+    },
+    "pickZooMap": {
+      "title": "Mapa do zoo",
+      "pickRandom": "Escolher ao acaso (avançado)",
+      "pleaseSelect": "(Seleciona)",
+      "mapA": "Mapa A (fácil)",
+      "map0": "Mapa 0 (intermédio)",
+      "mapAdvanced": "Mapa {id} (avançado)",
+      "mapAdvancedMapPack": "Mapa {id} (avançado, Map Pack {mapPack})"
+    }
+  },
+  "setupARNO": {
+    "title": "Preparação do ARNO",
+    "setupPlayerCount": "Prepara o jogo de acordo com o número de jogadores, incluindo o(s) ARNO(s). Um jogador humano será o primeiro a jogar.",
+    "startPoints": "Cada ARNO começa com <b>-{count} pontos de conservação</b> e com pontos de atração de acordo com a ordem dos jogadores.",
+    "startPointsConservation": "Coloca {count} marcadores de jogador como lembrete ao lado do contador de pontos de conservação do ARNO e retira-os um a um assim que o ARNO marcar os primeiros pontos de conservação.",
+    "startPointsAppeal": "Por exemplo, se o ARNO for o 3.º jogador, começa com 2 pontos de atração.",
+    "startComponents": "Cada ARNO recebe os componentes de uma cor, um tabuleiro de zoo (mapa A), uma carta de pontuação final virada para baixo e 8 cartas de zoo ao acaso.",
+    "startComponentsKeepCards": "O ARNO só fica com as 2 primeiras cartas de projeto de conservação, no máximo. Todas as cartas de patrocinador e de animal são descartadas.",
+    "discardedSponsorCards": "Indica o número de <b>cartas de patrocinador</b> descartadas durante a preparação:",
+    "playerTokens": "Coloca todos os marcadores de jogador da cor do ARNO ao lado do tabuleiro de zoo dele.",
+    "associationWorker": "O ARNO começa com um trabalhador da associação no bloco de notas. Coloca os outros 3 nos espaços indicados por baixo do bloco de notas, no tabuleiro de zoo dele.",
+    "finalScoringCard": "Coloca a carta de pontuação final na área esquerda do tabuleiro de zoo. Assim, tapa a área de construção, que o ARNO não usa.",
+    "noDiceActionCards": "Não precisas de dados nem de cartas de ação."
+  },
+  "roundPlayer": {
+    "title": "Jogador | Jogador {player}",
+    "info": "Joga o teu turno."
+  },
+  "roundBot": {
+    "title": "ARNO | ARNO {bot}",
+    "upgrade": "Melhorar",
+    "revertUpgrade": "Reverter",
+    "reroll": "Voltar a lançar",
+    "associationWorker": "O ARNO coloca um <b>trabalhador da associação</b>:",
+    "fallbackText": "Alternativa, se não for possível:",
+    "upgradeCard": {
+      "title": "Melhorar carta",
+      "text": "Melhorar uma carta de ação do ARNO?",
+      "note": "Nota: assim que o ARNO chega a 2 pontos de conservação, escolhe sempre ficar com um trabalhador da associação adicional, e não melhorar uma carta.",
+      "noteAppeal15BonusTile": "O ARNO escolhe a peça de bónus se passar de 15 de reputação (se ainda estiver disponível)."
+    },
+    "revertUpgradeCard": {
+      "title": "Reverter melhoria de carta",
+      "text": "Podes reverter uma carta melhorada se a tiveres melhorado <i>por engano</i>.",
+      "choose": "(Escolher)"
+    },
+    "actionHelpAssociationWorker": {
+      "title": "Colocar trabalhador",
+      "text": "Se o ARNO já tiver um dos seus trabalhadores nesta tarefa da associação, escolhe a tarefa seguinte mais alta onde ainda não tenha nenhum trabalhador. Na prática, usa marcadores X para reforçar a ação; nunca coloca dois trabalhadores na mesma ação. Se não houver nenhuma tarefa mais alta disponível, escolhe a tarefa mais baixa disponível seguinte.",
+      "text-fallback": "Se o ARNO já não tiver trabalhadores disponíveis, recebe +2 pontos de conservação e avança o marcador de intervalo +2. Além disso, recebe um novo zoo parceiro ou uma nova universidade parceira. Prefere o tipo que lhe faz mais falta.",
+      "chooseDifferent": "Escolhe outra ação da associação:"
+    },
+    "actionHelpProjectConservationWork": {
+      "title": "Trabalho em projeto de conservação"
+    },
+    "actionFallbackPickPartnerZooOrUniversity": {
+      "title": "Ganhar zoo parceiro ou universidade"
+    },
+    "pickConservationProject": {
+      "conservationProjectSelection": "Seleção do projeto de conservação",
+      "conservationProjectsHand": "Quantas cartas de projeto de conservação tem o ARNO no tabuleiro de zoo dele?",
+      "conservationProjectsBoardNoToken": "Quantas cartas de projeto de conservação estão disponíveis ao lado do tabuleiro da associação sem nenhum marcador de jogador? (Ignora os marcadores de bloqueio da cor não usada.)",
+      "conservationProjectsBoardAvailable": "Quantas cartas de projeto de conservação estão disponíveis ao lado do tabuleiro da associação que o ARNO ainda não apoiou?",
+      "pick": "Escolher projeto de conservação",
+      "pickFromHand": "O ARNO apoia a {number}.ª carta de projeto de conservação do tabuleiro de zoo dele.",
+      "pickFromBoardNoToken": "O ARNO apoia o {number}.º projeto de conservação ao lado do tabuleiro da associação sem nenhum marcador de jogador.",
+      "pickFromBoardAvailable": "O ARNO apoia o {number}.º projeto de conservação ao lado do tabuleiro da associação que está disponível para ele.",
+      "tokenPlacement": "Colocação do marcador",
+      "projectSlotLeftMost": "O ARNO prefere colocar o marcador no espaço mais à esquerda.",
+      "projectSlotMiddle": "O ARNO prefere colocar o marcador no espaço do meio.",
+      "projectSlotRightMost": "O ARNO prefere colocar o marcador no espaço mais à direita.",
+      "projectSlotAlternatives": "Se esse espaço já estiver ocupado por outro jogador, coloca-o no nível seguinte à esquerda. Se também não for possível, no nível disponível seguinte à direita.",
+      "projectModule": {
+        "tokenPlacement": "O ARNO coloca um marcador neste espaço (por ordem de preferência):",
+        "gainConservationPoints": "O ARNO ganha os pontos de conservação e os outros bónus deste espaço: <b>{slot}</b>. Se este espaço já estiver ocupado por outro jogador, ganha os pontos do nível seguinte à esquerda. Se também não for possível, do nível disponível seguinte à direita."
+      }
+    },
+    "gainPartnerZooOrUniversity": {
+      "missingMost": "O que faz mais falta ao ARNO?",
+      "partnerZoo": "Zoo parceiro",
+      "partnerUniversity": "Universidade parceira",
+      "pickRandom": "Escolher ao acaso"
+    },
+    "takeCardDisplay": {
+      "sponsorCardDiscard": "Assinala aqui se for uma carta de patrocinador (e descarta-a)"
+    }
+  },
+  "difficultyLevel": {
+    "1": "Nível 1: Principiante",
+    "2": "Nível 2: Fácil",
+    "3": "Nível 3: Médio",
+    "4": "Nível 4: Difícil",
+    "5": "Nível 5: Muito difícil",
+    "6": "Nível 6: Extremamente difícil"
+  },
+  "cardType": {
+    "animals": "Animais",
+    "association": "Associação",
+    "build": "Construir",
+    "cards": "Cartas",
+    "sponsors": "Patrocinadores"
+  },
+  "cardAction": {
+    "gain-partner-zoo": "Ganha o <b>zoo parceiro n.º {number}</b>.",
+    "gain-partner-university": "Ganha a <b>universidade parceira n.º {number}</b>.",
+    "conservation-project-work": "<b>Trabalho em projeto de conservação</b>.",
+    "take-card-display": "Apanha a <b>carta n.º {number}</b> do expositor.",
+    "token-scoring-card": "Coloca <b>1</b> marcador de jogador do ARNO na <b>carta de pontuação final</b> dele.",
+    "token-notepad": "Coloca <b>{amount}</b> marcador de jogador do ARNO no <b>bloco de notas</b> dele (para o efeito de pontuação final). | Coloca <b>{amount}</b> marcadores de jogador do ARNO no <b>bloco de notas</b> dele (para o efeito de pontuação final).",
+    "donate": "O ARNO faz um donativo."
+  },
+  "projectSlot": {
+    "right": "Direita",
+    "middle": "Meio",
+    "left": "Esquerda"
+  },
+  "aboutARNO": {
+    "link": "Regras do ARNO",
+    "title": "Resumo das regras do A.R.N.O.",
+    "noMoney": "O ARNO <b>não usa dinheiro</b>. Não gasta dinheiro em ações e nunca recebe dinheiro (por exemplo, durante os intervalos ou de cartas de animal).",
+    "rightArea": "O ARNO <b>só usa a área direita do tabuleiro de zoo dele</b>. É aí que coloca os zoos e as universidades parceiras e de onde tira os trabalhadores da associação. Também recebe os bónus assim que os destapa. A área esquerda do tabuleiro de zoo não conta e só serve para colocar as cartas de zoo e a carta de pontuação final.",
+    "bonuses": "O ARNO recebe os seguintes <b>bónus</b> do tabuleiro de zoo e dos tabuleiros gerais: <b>pontos de conservação, melhorias de cartas, pontos de reputação e trabalhadores da associação</b>. Além do dinheiro, também não recebe bónus de cartas de animal ou de patrocinador, de edifícios, de recintos, de marcadores X nem durante os intervalos.",
+    "referenceValues": "As cartas de animal empilhadas no tabuleiro de zoo do ARNO dão <b>valores de referência para certos efeitos de cartas</b> dos jogadores humanos. Sempre que o ARNO coloca outra carta de animal na pilha, os ícones dela ativam os efeitos de cartas do(s) outro(s) jogador(es).",
+    "noEffectTarget": "O ARNO <b>nunca pode ser alvo de um efeito interativo</b>. Nesses casos, usa os efeitos alternativos de jogo solo dessas cartas.",
+    "receiveCards": "Sempre que o ARNO <b>recebe cartas</b> durante o jogo, descarta todas as cartas de patrocinador e empilha as cartas de animal e de projeto de conservação no tabuleiro de zoo dele.",
+    "projectModuleInfo": "No módulo opcional de projetos de conservação é importante <b>contar todas as cartas de patrocinador</b> descartadas em qualquer momento. Para isso, tens de indicar o número de cartas de patrocinador que o ARNO descarta durante o intervalo (na caixa de diálogo correspondente) ou quando apanha uma carta."
+  },
+  "roundDisplay": {
+    "round": "Ronda {round}"
+  },
+  "breakInfo": {
+    "link": "Intervalo",
+    "drawThreeCards": "Durante os intervalos, o ARNO tira <b>três cartas</b> do baralho. Fica com a primeira carta de projeto de conservação e joga a primeira carta de animal para o tabuleiro de zoo dele.",
+    "triggerBonus": "A carta de animal jogada pode ativar um efeito de bónus para o(s) jogador(es) humano(s). As outras cartas são descartadas.",
+    "discardedSponsorCards": "Indica o número de <b>cartas de patrocinador</b> descartadas durante o intervalo:"
+  },
+  "bonusTile": {
+    "link": "Peça de bónus",
+    "text": "O ARNO nunca escolhe o bónus pré-impresso.",
+    "pick": "Escolher peça de bónus",
+    "left": "O ARNO fica com a peça de bónus da <b>esquerda</b> do expositor.",
+    "right": "O ARNO fica com a peça de bónus da <b>direita</b> do expositor.",
+    "usage": "O ARNO só pode usar estas três peças de bónus. Não recebe nenhum bónus das outras.",
+    "pickPartnerZoo": "Escolher zoo parceiro",
+    "pickPartnerUniversity": "Escolher universidade parceira"
+  },
+  "sponsorCardDiscard": {
+    "count": "Cartas de patrocinador descartadas pelo ARNO: | Cartas de patrocinador descartadas pelo ARNO {bot}:"
+  },
+  "projectTrackerArnoStatus": {
+    "title": "Estado do ARNO",
+    "trackerPosition": "Posição do marcador",
+    "preferredProjectSlot": "Espaço preferido nos projetos de conservação",
+    "kioskCount": "Número de quiosques"
+  },
+  "scoring": {
+    "title": "Pontuação",
+    "humanPlayers": "Jogadores humanos",
+    "humanPlayersText": "Recebe pontos de conservação ou de atração das <b>cartas de pontuação final</b> e de todas as cartas com o <b>ícone de fim de jogo</b>.",
+    "botText": "Recebe <b>{conservationPoints} ponto(s) de conservação</b> por {tokenScoringCardCount} marcador(es) na carta de pontuação final e {tokenNotepadCount} marcador(es) no bloco de notas.",
+    "conservationPoints": "Pontos de conservação",
+    "appeal": "Atração",
+    "victoryPoints": "Pontos de vitória",
+    "appealReputationTrack": "A aplicação conta a atração que o ARNO recebe ao jogar as cartas. Não consegue contar a atração que o ARNO recebe em vez de reputação no passo 15 da escala de reputação."
+  },
+  "notfound": {
+    "title": "Não encontrado"
+  },
+  "action": {
+    "playGame": "Jogar",
+    "startGame": "Começar o jogo",
+    "next": "Seguinte",
+    "abortGame": "Abandonar o jogo",
+    "abortGameConfirm": "Abandonar o jogo em curso - tens a certeza?",
+    "finishGame": "Terminar o jogo",
+    "finishGameConfirm": "Terminar este jogo e passar à pontuação - tens a certeza?",
+    "endGame": "Terminar o jogo",
+    "endGameConfirm": "Terminar este jogo e voltar ao ecrã inicial - tens a certeza?",
+    "cancel": "Cancelar",
+    "backToHome": "Voltar ao início",
+    "back": "Voltar",
+    "close": "Fechar",
+    "reset": "Repor"
+  },
+  "footer": {
+    "credits": "Créditos"
+  },
+  "serviceWorkerUpdatedRefresh": {
+    "title": "Atualizar a aplicação",
+    "notice": "A aplicação foi atualizada - queres atualizar para usar a versão mais recente?"
+  }
+}
