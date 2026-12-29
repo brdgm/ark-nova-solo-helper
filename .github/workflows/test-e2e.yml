@@ -7,12 +7,11 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    container:
-      image: mcr.microsoft.com/playwright:v1.62.1-noble
-      options: --user 1001
-
     steps:
-      - uses: brdgm/github-action-test-e2e@v1
+      - uses: brdgm/github-action-test-e2e@v2

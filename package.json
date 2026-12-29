@@ -1,6 +1,6 @@
 {
   "name": "@brdgm/ark-nova-solo-helper",
-  "version": "3.1.19",
+  "version": "3.1.20",
   "private": true,
   "description": "Ark Nova Solo Helper",
   "appDeployName": "ark-nova",
@@ -29,9 +29,10 @@
     "vue-router": "^5.0.0"
   },
   "devDependencies": {
+    "@brdgm/eslint-plugin-i18n-json": "^5.0.1",
     "@intlify/unplugin-vue-i18n": "^11.0.0",
     "@playwright/test": "^1.51.0",
-    "@tsconfig/node24": "^24.0.0",
+    "@tsconfig/node26": "^26.0.0",
     "@types/bootstrap": "^5.2.10",
     "@types/chai": "^5.2.0",
     "@types/jsdom": "^30.0.0",
@@ -39,26 +40,25 @@
     "@types/mocha": "^10.0.10",
     "@typescript-eslint/eslint-plugin": "^8.26.0",
     "@typescript-eslint/parser": "^8.26.0",
-    "@vite-pwa/assets-generator": "^1.0.0",
+    "@vite-pwa/assets-generator": "^2.0.0",
     "@vitejs/plugin-legacy": "^8.0.0",
     "@vitejs/plugin-vue": "^6.0.0",
-    "@vitest/coverage-istanbul": "^4.0.0",
+    "@vitest/coverage-istanbul": "^5.0.0",
     "@vitest/eslint-plugin": "^1.1.36",
     "@vue/eslint-config-typescript": "^14.5.0",
     "babel-plugin-istanbul": "^8.0.0",
     "chai": "^6.0.0",
     "eslint": "^10.0.0",
-    "eslint-plugin-i18n-json": "github:brdgm/eslint-plugin-i18n-json#4.1.2",
     "eslint-plugin-playwright": "^2.2.0",
     "eslint-plugin-vue": "^10.0.0",
-    "jsdom": "^30.0.0",
+    "jsdom": "^31.0.0",
     "nodemon": "^3.1.9",
     "sass": "~1.78.0",
     "source-map-support": "^0.5.21",
     "ts-node": "^10.9.2",
-    "typescript": "^5.8.2",
+    "typescript": "^6.0.3",
     "vite": "^8.0.0",
-    "vite-plugin-pwa": "^1.0.0",
-    "vitest": "^4.0.0"
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.0.0"
   }
 }
